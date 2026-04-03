@@ -1,0 +1,33 @@
+<% layout('layouts/boilerplate') -%>
+<h3 class="col-6 offset-3">Log in to Wanderlust</h3>
+<br>
+<div class="row">
+    <div class="col-6 offset-3">
+        <form class="needs-validation" novalidate>
+            <label for="username" class="customRange1">Username:</label>
+            <input
+                type="text"
+                class="form-control"
+                id="username"
+                required
+            >
+            <div class="invalid-feedback">
+                Please provide a valid username.
+            </div>
+
+            <label for="password" class="customRange1">Password:</label>
+            <input
+                type="password"
+                class="form-control"
+                id="password"
+                required
+            >
+            <div class="invalid-feedback">
+                Please provide a valid password.
+            </div>
+
+            <br>
+            <button type="button" class="btn btn-dark">Log In</button>
+        </form>
+    </div>
+</div>
